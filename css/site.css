@@ -1,0 +1,62 @@
+
+body{font-family:Heebo,Arial;margin:0;background:#f2f4f1;color:#4a4a4a}
+
+.main-header{
+background:linear-gradient(90deg,#8ca68c,#c0b283);
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.logo{font-size:26px;font-weight:900}
+
+.nav-menu a{
+color:#e6f0db;
+text-decoration:none;
+margin:0 15px;
+font-weight:700;
+}
+
+.hero{
+background:linear-gradient(135deg,#c0b283cc,#8ca68ccc);
+padding:80px 30px;
+text-align:center;
+border-radius:35px;
+margin:30px auto;
+max-width:900px;
+}
+
+.page-container{max-width:1100px;margin:auto;padding:30px}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+margin-bottom:30px;
+box-shadow:0 6px 25px rgba(0,0,0,0.1);
+}
+
+button{
+background:#a9c7a7;
+border:none;
+padding:12px 30px;
+border-radius:30px;
+cursor:pointer;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0 20px;
+border-radius:20px;
+border:1px solid #a9c7a7;
+}
+
+table{width:100%;border-collapse:collapse}
+
+th{background:#8ca68c;color:white;padding:10px}
+td{background:#f7faf6;padding:10px;text-align:center}
+
+.page-credit{text-align:center;margin:40px 0;font-size:14px}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>סקר</title>
+<link rel="stylesheet" href="css/site.css">
+<script defer src="js/site.js"></script>
+</head>
+<body>
+
+
+<header class="main-header">
+<div class="logo">Women Combat IDF</div>
+<nav class="nav-menu">
+<a class="nav-link" href="index.html">בית</a>
+<a class="nav-link" href="legalinfo.html">מידע משפטי</a>
+<a class="nav-link" href="medicalinfo.html">מידע רפואי</a>
+<a class="nav-link" href="opinions.html">דעות</a>
+<a class="nav-link" href="survey.html">סקר</a>
+<a class="nav-link" href="results.html">תוצאות</a>
+</nav>
+</header>
+
+
+
+<div class="page-container">
+<div class="card">
+
+<h1>סקר עמדות</h1>
+
+<form id="surveyForm">
+
+<label>שם מלא</label>
+<input id="name" required>
+
+<label>גיל</label>
+<input id="age" type="number" min="12" max="21" required>
+
+<label>מגדר</label>
+<select id="gender" required>
+<option value="">בחר</option>
+<option>זכר</option>
+<option>נקבה</option>
+<option>אחר</option>
+</select>
+
+<label>נשים בתפקידי לחימה?</label>
+<select id="support" required>
+<option value="">בחר</option>
+<option>כן</option>
+<option>לא</option>
+<option>לא בטוח</option>
+</select>
+
+<label>מבחן יכולת בלבד?</label>
+<select id="ability" required>
+<option value="">בחר</option>
+<option>כן</option>
+<option>לא</option>
+<option>לא בטוח</option>
+</select>
+
+<label>היכרות עם הנושא</label>
+<select id="knowledge" required>
+<option value="">בחר</option>
+<option>מכיר מאוד</option>
+<option>מכיר קצת</option>
+<option>לא מכיר כמעט</option>
+</select>
+
+<button type="submit">שלח</button>
+
+</form>
+
+</div>
+</div>
+
+<script src="js/survey.js"></script>
+
+
+<div class="page-credit">
+© 2026 - קבוצת העבודה: שירה מנוחין, שני מויאל, יסמין ספיר, עלמה חזי
+</div>
+
+</body>
+</html>
